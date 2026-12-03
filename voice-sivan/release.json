@@ -67,6 +67,15 @@
       "uploadPath": "ivr2:/M1001.wav"
     },
     {
+      "id": "callback",
+      "text": "נחזור אליך",
+      "hash": "c0a11bac",
+      "version": 1,
+      "status": "published",
+      "file": "callback-012",
+      "yemotFile": "012"
+    },
+    {
       "id": "no-answer",
       "text": "להזמנה במענה האוטומטי הקש 1. לבירור על הזמנה קיימת הקש 9.",
       "hash": "27835d31",

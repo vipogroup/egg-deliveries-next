@@ -8,6 +8,15 @@
   "systemUnits": 0.598,
   "clips": [
     {
+      "id": "desk",
+      "text": "שלום, הגעתם להזמנת ביצים. להזמנה הקישו 1. למזכירה הקישו 2.",
+      "hash": "d13e0001",
+      "version": 1,
+      "status": "published",
+      "file": "desk-013",
+      "yemotFile": "013"
+    },
+    {
       "id": "greeting",
       "text": "שלום, הגעתם להזמנת ביצים. להזמנה חדשה, הקישו 1.",
       "hash": "47b0744f",

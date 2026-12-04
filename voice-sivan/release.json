@@ -8,15 +8,6 @@
   "systemUnits": 0.598,
   "clips": [
     {
-      "id": "desk",
-      "text": "שלום, הגעתם למוקד ההזמנות של ביצי החסד. להזמנה הקישו 1, או המתינו. תודה.",
-      "hash": "d14e0001",
-      "version": 1,
-      "status": "published",
-      "file": "desk-014",
-      "yemotFile": "014"
-    },
-    {
       "id": "greeting",
       "text": "שלום, הגעתם להזמנת ביצים. להזמנה חדשה, הקישו 1.",
       "hash": "47b0744f",
@@ -74,15 +65,6 @@
       "file": "m1001-66ec6996",
       "yemotFile": "M1001.wav",
       "uploadPath": "ivr2:/M1001.wav"
-    },
-    {
-      "id": "callback",
-      "text": "נחזור אליך",
-      "hash": "c0a11bac",
-      "version": 1,
-      "status": "published",
-      "file": "callback-012",
-      "yemotFile": "012"
     },
     {
       "id": "no-answer",

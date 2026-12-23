@@ -1,4 +1,4 @@
-const CACHE = 'egg-shell-53'
+const CACHE = 'egg-shell-54'
 
 self.addEventListener('install', () => {
   self.skipWaiting()
